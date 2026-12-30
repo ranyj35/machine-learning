@@ -1,0 +1,669 @@
+C:\Users\32383\Desktop\machine_learning\ReChorus\src\models\context\DCNv2.py:100: SyntaxWarning: invalid escape sequence '\s'
+  x_{l+1} = \sum_{i=1}^K G_i(x_l)E_i(x_l)+x_l
+C:\Users\32383\Desktop\machine_learning\ReChorus\src\models\context\WideDeep.py:7: SyntaxWarning: invalid escape sequence '\&'
+  Wide {\&} Deep Learning for Recommender Systems, Cheng et al. 2016. The 1st workshop on deep learning for recommender systems.
+Namespace(model_name='BPRMF', model_mode='')
+--------------------------------------------- BEGIN: 2026-12-30 14:30:14 ---------------------------------------------
+
+
+===========================================
+
+ Arguments          | Values               
+
+===========================================
+
+ batch_size         | 2048                
+
+ data_appendix      |                     
+
+ dataset            | Grocery_and_Gourm...
+
+ dropout            | 0                   
+
+ early_stop         | 10                  
+
+ emb_size           | 64                  
+
+ epoch              | 100                 
+
+ eval_batch_size    | 256                 
+
+ gpu                | 0                   
+
+ l2                 | 1e-06               
+
+ lr                 | 0.001               
+
+ main_metric        |                     
+
+ num_neg            | 1                   
+
+ num_workers        | 0                   
+
+ optimizer          | Adam                
+
+ random_seed        | 0                   
+
+ save_final_results | 1                   
+
+ test_all           | 0                   
+
+ topk               | 5,10,20,50          
+
+===========================================
+Device: cuda
+Load corpus from ../data/Grocery_and_Gourmet_Food\BaseReader.pkl
+#params: 1497344
+BPRMF(
+  (u_embeddings): Embedding(14682, 64)
+  (i_embeddings): Embedding(8714, 64)
+)
+
+Prepare dev:   0%|          | 0/14681 [00:00<?, ?it/s]
+Prepare dev:  93%|█████████▎| 13702/14681 [00:00<00:00, 136995.63it/s]
+                                                                      
+
+Prepare test:   0%|          | 0/14681 [00:00<?, ?it/s]
+                                                       
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Test Before Training: (HR@5:0.0523,NDCG@5:0.0313,HR@10:0.1034,NDCG@10:0.0475,HR@20:0.2037,NDCG@20:0.0726,HR@50:0.5053,NDCG@50:0.1314)
+Optimizer: Adam
+
+Epoch 1  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 1     loss=0.6931 [2.4 s]	dev=(HR@5:0.0972,NDCG@5:0.0640) [0.0 s] *
+
+Epoch 2  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 2     loss=0.6867 [0.7 s]	dev=(HR@5:0.2246,NDCG@5:0.1463) [0.0 s] *
+
+Epoch 3  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 3     loss=0.6428 [0.7 s]	dev=(HR@5:0.2419,NDCG@5:0.1590) [0.0 s] *
+
+Epoch 4  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 4     loss=0.5645 [0.6 s]	dev=(HR@5:0.2566,NDCG@5:0.1696) [0.0 s] *
+
+Epoch 5  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 5     loss=0.5046 [0.7 s]	dev=(HR@5:0.2664,NDCG@5:0.1779) [0.0 s] *
+
+Epoch 6  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 6     loss=0.4667 [0.7 s]	dev=(HR@5:0.2758,NDCG@5:0.1887) [0.1 s] *
+
+Epoch 7  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 7     loss=0.4381 [0.7 s]	dev=(HR@5:0.2838,NDCG@5:0.1965) [0.1 s] *
+
+Epoch 8  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 8     loss=0.4141 [0.8 s]	dev=(HR@5:0.2948,NDCG@5:0.2050) [0.1 s] *
+
+Epoch 9  :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 9     loss=0.3924 [0.8 s]	dev=(HR@5:0.3039,NDCG@5:0.2124) [0.1 s] *
+
+Epoch 10 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 10    loss=0.3724 [0.7 s]	dev=(HR@5:0.3113,NDCG@5:0.2192) [0.1 s] *
+
+Epoch 11 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 11    loss=0.3526 [0.7 s]	dev=(HR@5:0.3179,NDCG@5:0.2252) [0.1 s] *
+
+Epoch 12 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 12    loss=0.3336 [0.7 s]	dev=(HR@5:0.3253,NDCG@5:0.2301) [0.1 s] *
+
+Epoch 13 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 13    loss=0.3161 [0.7 s]	dev=(HR@5:0.3291,NDCG@5:0.2345) [0.1 s] *
+
+Epoch 14 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 14    loss=0.2999 [0.7 s]	dev=(HR@5:0.3342,NDCG@5:0.2386) [0.1 s] *
+
+Epoch 15 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 15    loss=0.2820 [0.7 s]	dev=(HR@5:0.3383,NDCG@5:0.2425) [0.1 s] *
+
+Epoch 16 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 16    loss=0.2681 [0.7 s]	dev=(HR@5:0.3416,NDCG@5:0.2451) [0.1 s] *
+
+Epoch 17 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 17    loss=0.2536 [0.8 s]	dev=(HR@5:0.3464,NDCG@5:0.2481) [0.1 s] *
+
+Epoch 18 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 18    loss=0.2406 [0.7 s]	dev=(HR@5:0.3498,NDCG@5:0.2509) [0.1 s] *
+
+Epoch 19 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 19    loss=0.2287 [0.7 s]	dev=(HR@5:0.3535,NDCG@5:0.2535) [0.1 s] *
+
+Epoch 20 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 20    loss=0.2145 [0.8 s]	dev=(HR@5:0.3560,NDCG@5:0.2549) [0.1 s] *
+
+Epoch 21 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 21    loss=0.2025 [0.7 s]	dev=(HR@5:0.3577,NDCG@5:0.2564) [0.1 s] *
+
+Epoch 22 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 22    loss=0.1924 [0.7 s]	dev=(HR@5:0.3607,NDCG@5:0.2580) [0.1 s] *
+
+Epoch 23 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 23    loss=0.1824 [0.7 s]	dev=(HR@5:0.3635,NDCG@5:0.2605) [0.1 s] *
+
+Epoch 24 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 24    loss=0.1724 [0.7 s]	dev=(HR@5:0.3652,NDCG@5:0.2615) [0.1 s] *
+
+Epoch 25 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 25    loss=0.1636 [0.7 s]	dev=(HR@5:0.3660,NDCG@5:0.2623) [0.1 s] *
+
+Epoch 26 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 26    loss=0.1560 [0.7 s]	dev=(HR@5:0.3664,NDCG@5:0.2632) [0.1 s] *
+
+Epoch 27 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 27    loss=0.1489 [0.8 s]	dev=(HR@5:0.3690,NDCG@5:0.2650) [0.1 s] *
+
+Epoch 28 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 28    loss=0.1413 [0.7 s]	dev=(HR@5:0.3721,NDCG@5:0.2667) [0.1 s] *
+
+Epoch 29 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 29    loss=0.1346 [0.7 s]	dev=(HR@5:0.3735,NDCG@5:0.2676) [0.1 s] *
+
+Epoch 30 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 30    loss=0.1280 [0.7 s]	dev=(HR@5:0.3747,NDCG@5:0.2683) [0.1 s] *
+
+Epoch 31 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 31    loss=0.1219 [0.8 s]	dev=(HR@5:0.3762,NDCG@5:0.2694) [0.1 s] *
+
+Epoch 32 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 32    loss=0.1167 [0.7 s]	dev=(HR@5:0.3769,NDCG@5:0.2700) [0.1 s] *
+
+Epoch 33 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 33    loss=0.1114 [0.7 s]	dev=(HR@5:0.3786,NDCG@5:0.2715) [0.1 s] *
+
+Epoch 34 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 34    loss=0.1062 [0.7 s]	dev=(HR@5:0.3804,NDCG@5:0.2729) [0.1 s] *
+
+Epoch 35 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 35    loss=0.1016 [0.7 s]	dev=(HR@5:0.3801,NDCG@5:0.2728) [0.1 s]
+
+Epoch 36 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 36    loss=0.0986 [0.8 s]	dev=(HR@5:0.3812,NDCG@5:0.2735) [0.1 s] *
+
+Epoch 37 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 37    loss=0.0936 [0.8 s]	dev=(HR@5:0.3817,NDCG@5:0.2742) [0.1 s] *
+
+Epoch 38 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 38    loss=0.0909 [0.8 s]	dev=(HR@5:0.3831,NDCG@5:0.2750) [0.1 s] *
+
+Epoch 39 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 39    loss=0.0868 [0.7 s]	dev=(HR@5:0.3846,NDCG@5:0.2758) [0.1 s] *
+
+Epoch 40 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 40    loss=0.0840 [0.7 s]	dev=(HR@5:0.3837,NDCG@5:0.2749) [0.1 s]
+
+Epoch 41 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 41    loss=0.0804 [0.7 s]	dev=(HR@5:0.3845,NDCG@5:0.2754) [0.1 s]
+
+Epoch 42 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 42    loss=0.0786 [0.8 s]	dev=(HR@5:0.3853,NDCG@5:0.2760) [0.1 s] *
+
+Epoch 43 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 43    loss=0.0754 [0.7 s]	dev=(HR@5:0.3861,NDCG@5:0.2764) [0.1 s] *
+
+Epoch 44 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 44    loss=0.0728 [0.7 s]	dev=(HR@5:0.3870,NDCG@5:0.2773) [0.1 s] *
+
+Epoch 45 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 45    loss=0.0701 [0.7 s]	dev=(HR@5:0.3872,NDCG@5:0.2774) [0.1 s] *
+
+Epoch 46 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 46    loss=0.0688 [0.8 s]	dev=(HR@5:0.3874,NDCG@5:0.2777) [0.1 s] *
+
+Epoch 47 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 47    loss=0.0662 [0.8 s]	dev=(HR@5:0.3882,NDCG@5:0.2778) [0.1 s] *
+
+Epoch 48 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 48    loss=0.0645 [0.9 s]	dev=(HR@5:0.3880,NDCG@5:0.2778) [0.1 s] *
+
+Epoch 49 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 49    loss=0.0629 [0.9 s]	dev=(HR@5:0.3878,NDCG@5:0.2782) [0.1 s] *
+
+Epoch 50 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 50    loss=0.0611 [0.9 s]	dev=(HR@5:0.3887,NDCG@5:0.2783) [0.1 s] *
+
+Epoch 51 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 51    loss=0.0598 [0.9 s]	dev=(HR@5:0.3898,NDCG@5:0.2786) [0.1 s] *
+
+Epoch 52 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 52    loss=0.0578 [0.9 s]	dev=(HR@5:0.3893,NDCG@5:0.2786) [0.1 s]
+
+Epoch 53 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 53    loss=0.0566 [0.9 s]	dev=(HR@5:0.3896,NDCG@5:0.2785) [0.1 s]
+
+Epoch 54 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 54    loss=0.0547 [0.7 s]	dev=(HR@5:0.3893,NDCG@5:0.2785) [0.0 s]
+
+Epoch 55 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 55    loss=0.0541 [0.6 s]	dev=(HR@5:0.3901,NDCG@5:0.2791) [0.0 s] *
+
+Epoch 56 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 56    loss=0.0522 [0.7 s]	dev=(HR@5:0.3901,NDCG@5:0.2792) [0.1 s] *
+
+Epoch 57 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 57    loss=0.0515 [0.7 s]	dev=(HR@5:0.3908,NDCG@5:0.2796) [0.1 s] *
+
+Epoch 58 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 58    loss=0.0500 [0.7 s]	dev=(HR@5:0.3922,NDCG@5:0.2805) [0.1 s] *
+
+Epoch 59 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 59    loss=0.0489 [0.7 s]	dev=(HR@5:0.3919,NDCG@5:0.2803) [0.1 s]
+
+Epoch 60 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 60    loss=0.0478 [0.7 s]	dev=(HR@5:0.3913,NDCG@5:0.2795) [0.1 s]
+
+Epoch 61 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 61    loss=0.0476 [0.7 s]	dev=(HR@5:0.3927,NDCG@5:0.2805) [0.1 s] *
+
+Epoch 62 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 62    loss=0.0463 [0.7 s]	dev=(HR@5:0.3926,NDCG@5:0.2810) [0.1 s] *
+
+Epoch 63 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 63    loss=0.0449 [0.7 s]	dev=(HR@5:0.3929,NDCG@5:0.2810) [0.1 s] *
+
+Epoch 64 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 64    loss=0.0441 [0.7 s]	dev=(HR@5:0.3932,NDCG@5:0.2812) [0.1 s] *
+
+Epoch 65 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 65    loss=0.0439 [0.7 s]	dev=(HR@5:0.3939,NDCG@5:0.2817) [0.1 s] *
+
+Epoch 66 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 66    loss=0.0431 [0.7 s]	dev=(HR@5:0.3950,NDCG@5:0.2818) [0.1 s] *
+
+Epoch 67 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 67    loss=0.0424 [0.7 s]	dev=(HR@5:0.3942,NDCG@5:0.2817) [0.1 s]
+
+Epoch 68 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 68    loss=0.0412 [0.7 s]	dev=(HR@5:0.3936,NDCG@5:0.2818) [0.1 s]
+
+Epoch 69 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 69    loss=0.0410 [0.7 s]	dev=(HR@5:0.3946,NDCG@5:0.2824) [0.1 s] *
+
+Epoch 70 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 70    loss=0.0404 [0.7 s]	dev=(HR@5:0.3943,NDCG@5:0.2826) [0.1 s] *
+
+Epoch 71 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 71    loss=0.0398 [0.8 s]	dev=(HR@5:0.3940,NDCG@5:0.2827) [0.1 s] *
+
+Epoch 72 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 72    loss=0.0390 [0.7 s]	dev=(HR@5:0.3939,NDCG@5:0.2827) [0.1 s] *
+
+Epoch 73 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 73    loss=0.0394 [0.7 s]	dev=(HR@5:0.3934,NDCG@5:0.2819) [0.1 s]
+
+Epoch 74 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 74    loss=0.0379 [0.7 s]	dev=(HR@5:0.3936,NDCG@5:0.2820) [0.1 s]
+
+Epoch 75 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 75    loss=0.0374 [0.7 s]	dev=(HR@5:0.3941,NDCG@5:0.2824) [0.1 s]
+
+Epoch 76 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 76    loss=0.0375 [0.7 s]	dev=(HR@5:0.3933,NDCG@5:0.2820) [0.1 s]
+
+Epoch 77 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 77    loss=0.0368 [0.7 s]	dev=(HR@5:0.3934,NDCG@5:0.2818) [0.1 s]
+
+Epoch 78 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 78    loss=0.0367 [0.7 s]	dev=(HR@5:0.3929,NDCG@5:0.2819) [0.1 s]
+
+Epoch 79 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 79    loss=0.0358 [0.7 s]	dev=(HR@5:0.3934,NDCG@5:0.2823) [0.1 s]
+
+Epoch 80 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 80    loss=0.0363 [0.7 s]	dev=(HR@5:0.3938,NDCG@5:0.2823) [0.1 s]
+
+Epoch 81 :   0%|                                                             | 0/60 [00:00<?, ?it/s]
+                                                                                                    
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+Epoch 81    loss=0.0355 [0.7 s]	dev=(HR@5:0.3930,NDCG@5:0.2823) [0.1 s]
+Early stop at 81 based on dev result.
+
+
+Best Iter(dev)=   72	 dev=(HR@5:0.3939,NDCG@5:0.2827) [67.6 s] 
+Load model from ../model/BPRMF/BPRMF__Grocery_and_Gourmet_Food__0__lr=0.001__l2=1e-06__emb_size=64__batch_size=2048.pt
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+
+Dev  After Training: (HR@5:0.3939,NDCG@5:0.2827,HR@10:0.4977,NDCG@10:0.3165,HR@20:0.5992,NDCG@20:0.3420,HR@50:0.7890,NDCG@50:0.3795)
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+
+
+Test After Training: (HR@5:0.3312,NDCG@5:0.2289,HR@10:0.4406,NDCG@10:0.2644,HR@20:0.5555,NDCG@20:0.2933,HR@50:0.7624,NDCG@50:0.3340)
+Saving top-100 recommendation results to: ../log/BPRMF\BPRMF__Grocery_and_Gourmet_Food__0__lr=0\rec-BPRMF-dev.csv
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+dev Prediction results saved!
+Saving top-100 recommendation results to: ../log/BPRMF\BPRMF__Grocery_and_Gourmet_Food__0__lr=0\rec-BPRMF-test.csv
+
+Predict:   0%|                                                               | 0/58 [00:00<?, ?it/s]
+                                                                                                    
+test Prediction results saved!
+
+
+--------------------------------------------- END: 2026-12-30 14:31:27 ---------------------------------------------
